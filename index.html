@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4efe6">
+  <title>SEHS3317 Practice</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <p class="eyebrow">PolyU SPEED · Computer system principles</p>
+      <h1>SEHS3317 Practice</h1>
+      <p class="lede">Concept multiple choice for the exam on <strong>17 Dec 2026, 19:30–21:30 HKT</strong>. No account. Works offline.</p>
+    </header>
+
+    <main id="home">
+      <p class="note">Original practice, grounded in the memorize notes and past papers. Recent Section A is marked not for publication, so those hidden MCQs are not reconstructed. Calculation drills are left out. Each attempt shuffles the questions and the choices. An English and Chinese explanation follows every answer.</p>
+
+      <fieldset class="length">
+        <legend>How many questions</legend>
+        <div class="pills" role="radiogroup" aria-label="Quiz length">
+          <label><input type="radio" name="length" value="10"> 10</label>
+          <label><input type="radio" name="length" value="20" checked> 20</label>
+          <label><input type="radio" name="length" value="all"> All selected</label>
+        </div>
+      </fieldset>
+
+      <div class="row-actions">
+        <button type="button" class="texty" id="select-all">Select all parts</button>
+        <button type="button" class="texty" id="select-none">Clear</button>
+      </div>
+
+      <fieldset class="parts-field">
+        <legend>Parts</legend>
+        <div class="parts" id="parts"></div>
+      </fieldset>
+    </main>
+
+    <main id="quiz" hidden>
+      <div class="quiz-meta">
+        <p class="progress" id="progress"></p>
+        <div class="bar" aria-hidden="true"><span id="bar"></span></div>
+        <p class="tags"><span id="part-tag"></span> <span id="source-tag"></span></p>
+      </div>
+      <h2 class="stem" id="stem"></h2>
+      <figure id="figure" hidden>
+        <img id="figure-img" alt="">
+      </figure>
+      <div class="options" id="options" role="group" aria-label="Answer choices"></div>
+      <section class="explain" id="explain" hidden>
+        <p class="verdict" id="verdict"></p>
+        <h3>English</h3>
+        <p id="explain-en"></p>
+        <h3 lang="zh-Hant">中文</h3>
+        <p id="explain-zh" lang="zh-Hant"></p>
+      </section>
+    </main>
+
+    <main id="results" hidden>
+      <p class="eyebrow">Results</p>
+      <p class="score" id="score"></p>
+      <p class="score-sub" id="score-sub"></p>
+      <div class="result-actions">
+        <button type="button" class="primary" id="again">New set</button>
+        <button type="button" class="secondary" id="missed">Practice missed</button>
+      </div>
+      <ol class="review" id="review"></ol>
+    </main>
+  </div>
+
+  <div class="dock" id="dock">
+    <button type="button" class="primary" id="start">Start practice</button>
+    <div class="dock-quiz" id="dock-quiz" hidden>
+      <button type="button" class="secondary" id="end">End and review</button>
+      <button type="button" class="primary" id="next" disabled>Next</button>
+    </div>
+    <button type="button" class="primary" id="home-btn" hidden>Back to parts</button>
+  </div>
+
+  <script src="js/questions.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
