@@ -3950,7 +3950,7 @@ window.QUESTIONS = [
     "part": "arduino-fill",
     "type": "fill",
     "source": "2526_2 B2(c)",
-    "stem": "The buzzer on pin 7 should pulse while the soil reading stays above 800, and the loop must be able to end. Fill the two missing lines.",
+    "stem": "The buzzer on pin 7 should pulse while the soil reading stays above 800, and the loop must be able to end. Fill the missing line.",
     "lines": [
       "int moisturePin = A0;",
       "int buzzerPin = 7;",
