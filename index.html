@@ -12,11 +12,20 @@
     <header class="top">
       <p class="eyebrow">PolyU SPEED · Computer system principles</p>
       <h1>SEHS3317 Practice</h1>
-      <p class="lede">Concept multiple choice for the exam on <strong>17 Dec 2026, 19:30–21:30 HKT</strong>. No account. Works offline.</p>
+      <p class="lede">Concept practice for the exam on <strong>17 Dec 2026, 19:30–21:30 HKT</strong>. No account. Works offline.</p>
     </header>
 
     <main id="home">
-      <p class="note">Original practice, grounded in the memorize notes and past papers. Recent Section A is marked not for publication, so those hidden MCQs are not reconstructed. Calculation drills are left out. Each attempt shuffles the questions and the choices. An English and Chinese explanation follows every answer.</p>
+      <p class="note">Grounded in the memorize notes and past papers. Recent Section A is marked not for publication, so those hidden MCQs are not reconstructed. Calculation drills are left out. Parts include concept MC, trap items, Arduino sketches, ordered flows, word-bank matching, and embedded yes/no. Each attempt shuffles questions and choices. English and 中文 follow every answer. Back returns to the previous question without reshuffling. Missed questions stay in this browser until you clear the notebook.</p>
+
+      <section class="notebook" id="notebook-card">
+        <h2>Missed notebook</h2>
+        <p id="notebook-blurb">No missed questions saved on this device yet.</p>
+        <div class="row-actions">
+          <button type="button" class="texty" id="practice-saved">Practice saved misses</button>
+          <button type="button" class="texty" id="clear-notebook">Clear notebook</button>
+        </div>
+      </section>
 
       <fieldset class="length">
         <legend>How many questions</legend>
@@ -48,7 +57,7 @@
       <figure id="figure" hidden>
         <img id="figure-img" alt="">
       </figure>
-      <div class="options" id="options" role="group" aria-label="Answer choices"></div>
+      <div id="board"></div>
       <section class="explain" id="explain" hidden>
         <p class="verdict" id="verdict"></p>
         <h3>English</h3>
@@ -73,8 +82,11 @@
   <div class="dock" id="dock">
     <button type="button" class="primary" id="start">Start practice</button>
     <div class="dock-quiz" id="dock-quiz" hidden>
-      <button type="button" class="secondary" id="end">End and review</button>
-      <button type="button" class="primary" id="next" disabled>Next</button>
+      <div class="dock-nav">
+        <button type="button" class="secondary" id="back">Back</button>
+        <button type="button" class="primary" id="next" disabled>Next</button>
+      </div>
+      <button type="button" class="secondary end-wide" id="end">End and review</button>
     </div>
     <button type="button" class="primary" id="home-btn" hidden>Back to parts</button>
   </div>
